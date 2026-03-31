@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+.netlify/
+dist/
+public/
+*.log
+.DS_Store
+firebase-config.json
